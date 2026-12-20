@@ -1,0 +1,22 @@
+{
+  "name": "threejs-hyperreal-template",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reusable, agent-ready Modern Three.js hyper-realism 3D game starter template (N8AO, occluded God-Rays, alpha-cutout instanced foliage, 4-layer terrain splatting, GLB/HDR pipeline).",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "dependencies": {
+    "n8ao": "^1.9.3",
+    "postprocessing": "^6.36.4",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3"
+  }
+}
